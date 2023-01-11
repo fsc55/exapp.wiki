@@ -1,13 +1,11 @@
 usage demo of the 3D heat map in exapp.
 
 
-[[images/exapp.jpg]]
-
-
+(https://github.com/fsc55/exapp/blob/main/images/exapp.jpg)
 
 
 
 a more elabotared application with more controls.
 
 
-[[images/plusexapp.jpg]]
+(https://github.com/fsc55/exapp/blob/main/images/plusexapp.jpg)
